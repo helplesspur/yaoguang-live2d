@@ -1,0 +1,241 @@
+{
+  "schema": 1,
+  "id": "qingluan",
+  "order": 200,
+  "accent": "#2B5BA8",
+  "assetBase": "./characters/qingluan",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png",
+      "parts/face_base.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.1,
+      "offsetY": 6
+    }
+  },
+  "license": "All Rights Reserved",
+  "i18n": {
+    "zh-CN": {
+      "name": "爻光",
+      "studioTitle": "爻光 Studio",
+      "tagline": "自定义角色 · 53 件",
+      "featureHint": "银发苗银青白礼服：独立苗银耳饰、孔雀羽飘带、长发、前后双层高开叉长裙随动作摆动，支持眨眼、口型同步与星星眼",
+      "keywords": "青鸾 银发 苗银 孔雀羽 咖啡杯 qingluan live2d custom character"
+    },
+    "zh-TW": {
+      "name": "爻光",
+      "studioTitle": "爻光 Studio",
+      "tagline": "自訂角色 · 53 件",
+      "featureHint": "銀髮苗銀青白禮服：獨立苗銀耳飾、孔雀羽飄帶、長髮、前後雙層高開叉長裙隨動作擺動，支援眨眼、口型同步與星星眼",
+      "keywords": "青鸞 銀髮 苗銀 孔雀羽 咖啡杯 qingluan live2d custom character"
+    },
+    "en": {
+      "name": "Qingluan",
+      "studioTitle": "Qingluan Studio",
+      "tagline": "Custom Character · 53 Parts",
+      "featureHint": "Silver-haired Miao-inspired gown: independent dangling earrings, peacock ribbons, hair and two-layer slit skirt sway with blinking, lip sync and starry eyes",
+      "keywords": "Qingluan silver hair miao peacock ribbon coffee cup live2d custom character"
+    },
+    "ja": {
+      "name": "青鸞",
+      "studioTitle": "青鸞 Studio",
+      "tagline": "カスタムキャラ · 53パーツ",
+      "featureHint": "銀髪・苗銀ドレス：独立ピアス、孔雀羽リボン、髪と前後二層スリットスカートが揺れ、まばたき・リップシンク・星目に対応",
+      "keywords": "青鸞 銀髪 孔雀羽 リボン コーヒー live2d custom character"
+    },
+    "ko": {
+      "name": "청란",
+      "studioTitle": "청란 Studio",
+      "tagline": "커스텀 캐릭터 · 53파츠",
+      "featureHint": "은발·묘은 드레스: 독립 귀걸이, 공작 깃털 리본, 머리카락과 이중 슬릿 스커트가 흔들리고 눈 깜빡임·립싱크·별눈을 지원합니다",
+      "keywords": "청란 은발 공작 깃털 리본 커피 live2d custom character"
+    }
+  },
+  "creator": {
+    "name": "Caikitty",
+    "url": "https://github.com/helplesspur"
+  },
+  "poses": [
+    {
+      "id": "default",
+      "label": {
+        "zh-CN": "默认",
+        "zh-TW": "預設",
+        "en": "Default"
+      },
+      "partVisibility": {
+        "arm_L": true,
+        "arm_L_idle": false,
+        "arm_L_fan": false,
+        "arm_L_divine": false,
+        "arm_L_peace": false,
+        "skirt_pleated": true,
+        "arms_skirt_curtsy": false,
+        "arm_R": true,
+        "arm_R_idle": false,
+        "arm_R_fan": false,
+        "arms_doll_sparkle": false,
+        "arms_pose_chin": false
+      }
+    },
+    {
+      "id": "idle",
+      "label": {
+        "zh-CN": "双手垂放",
+        "zh-TW": "雙手垂放",
+        "en": "Arms down"
+      },
+      "partVisibility": {
+        "arm_L": false,
+        "arm_L_idle": true,
+        "arm_L_fan": false,
+        "arm_L_divine": false,
+        "arm_L_peace": false,
+        "skirt_pleated": true,
+        "arms_skirt_curtsy": false,
+        "arm_R": false,
+        "arm_R_idle": true,
+        "arm_R_fan": false,
+        "arms_doll_sparkle": false,
+        "arms_pose_chin": false
+      }
+    },
+    {
+      "id": "fan",
+      "label": {
+        "zh-CN": "持扇",
+        "zh-TW": "持扇",
+        "en": "Fan"
+      },
+      "partVisibility": {
+        "arm_L": false,
+        "arm_L_idle": false,
+        "arm_L_fan": true,
+        "arm_L_divine": false,
+        "arm_L_peace": false,
+        "skirt_pleated": true,
+        "arms_skirt_curtsy": false,
+        "arm_R": false,
+        "arm_R_idle": false,
+        "arm_R_fan": true,
+        "arms_doll_sparkle": false,
+        "arms_pose_chin": false
+      }
+    },
+    {
+      "id": "divine",
+      "label": {
+        "zh-CN": "占卜",
+        "zh-TW": "占卜",
+        "en": "Divination"
+      },
+      "partVisibility": {
+        "arm_L": false,
+        "arm_L_idle": false,
+        "arm_L_fan": false,
+        "arm_L_divine": true,
+        "arm_L_peace": false,
+        "skirt_pleated": true,
+        "arms_skirt_curtsy": false,
+        "arm_R": true,
+        "arm_R_idle": false,
+        "arm_R_fan": false,
+        "arms_doll_sparkle": false,
+        "arms_pose_chin": false
+      }
+    },
+    {
+      "id": "peace",
+      "label": {
+        "zh-CN": "比耶",
+        "zh-TW": "比耶",
+        "en": "Peace sign"
+      },
+      "partVisibility": {
+        "arm_L": false,
+        "arm_L_idle": false,
+        "arm_L_fan": false,
+        "arm_L_divine": false,
+        "arm_L_peace": true,
+        "skirt_pleated": true,
+        "arms_skirt_curtsy": false,
+        "arm_R": true,
+        "arm_R_idle": false,
+        "arm_R_fan": false,
+        "arms_doll_sparkle": false,
+        "arms_pose_chin": false
+      }
+    },
+    {
+      "id": "doll",
+      "label": {
+        "zh-CN": "抱玩偶",
+        "zh-TW": "抱玩偶",
+        "en": "Hold doll"
+      },
+      "partVisibility": {
+        "arm_L": false,
+        "arm_L_idle": false,
+        "arm_L_fan": false,
+        "arm_L_divine": false,
+        "arm_L_peace": false,
+        "skirt_pleated": true,
+        "arms_skirt_curtsy": false,
+        "arm_R": false,
+        "arm_R_idle": false,
+        "arm_R_fan": false,
+        "arms_doll_sparkle": true,
+        "arms_pose_chin": false
+      }
+    },
+    {
+      "id": "chin",
+      "label": {
+        "zh-CN": "托腮",
+        "zh-TW": "托腮",
+        "en": "Hands at chin"
+      },
+      "partVisibility": {
+        "arm_L": false,
+        "arm_L_idle": false,
+        "arm_L_fan": false,
+        "arm_L_divine": false,
+        "arm_L_peace": false,
+        "skirt_pleated": true,
+        "arms_skirt_curtsy": false,
+        "arm_R": false,
+        "arm_R_idle": false,
+        "arm_R_fan": false,
+        "arms_doll_sparkle": false,
+        "arms_pose_chin": true
+      }
+    },
+    {
+      "id": "curtsy",
+      "label": {
+        "zh-CN": "提裙行礼",
+        "zh-TW": "提裙行禮",
+        "en": "Curtsy"
+      },
+      "partVisibility": {
+        "arm_L": false,
+        "arm_L_idle": false,
+        "arm_L_fan": false,
+        "arm_L_divine": false,
+        "arm_L_peace": false,
+        "skirt_pleated": false,
+        "arms_skirt_curtsy": true,
+        "arm_R": false,
+        "arm_R_idle": false,
+        "arm_R_fan": false,
+        "arms_doll_sparkle": false,
+        "arms_pose_chin": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,1206 @@
+{
+  "schema": 2,
+  "modelName": "qingluan-nb3-native-rgba",
+  "version": "2.0.1",
+  "headPivot": [
+    577,
+    392
+  ],
+  "neckPivot": [
+    577,
+    412
+  ],
+  "eyeLCenter": [
+    605.37,
+    331.4
+  ],
+  "eyeRCenter": [
+    549.04,
+    329.42
+  ],
+  "mouthCenter": [
+    577,
+    368.5
+  ],
+  "canvasWidth": 1152,
+  "canvasHeight": 1536,
+  "parts": [
+    {
+      "id": "ribbon_R",
+      "name": "Peacock Ribbon",
+      "nameZh": "孔雀羽飘带",
+      "group": "accessory",
+      "zIndex": 0,
+      "pivot": [
+        514,
+        453
+      ],
+      "meshCols": 6,
+      "meshRows": 12,
+      "src": "./characters/qingluan/parts/ribbon_R.png",
+      "bounds": {
+        "x": 239,
+        "y": 415,
+        "w": 314,
+        "h": 752
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "back_hair",
+      "name": "Back Hair",
+      "nameZh": "后发",
+      "group": "hair",
+      "zIndex": 1,
+      "pivot": [
+        577,
+        255
+      ],
+      "meshCols": 16,
+      "meshRows": 14,
+      "src": "./characters/qingluan/parts/back_hair.png",
+      "bounds": {
+        "x": 298,
+        "y": 209,
+        "w": 486,
+        "h": 701
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "skirt_back",
+      "name": "Skirt Back Lining",
+      "nameZh": "长裙后摆内衬",
+      "group": "body",
+      "zIndex": 2,
+      "pivot": [
+        577,
+        645
+      ],
+      "meshCols": 12,
+      "meshRows": 10,
+      "src": "./characters/qingluan/parts/skirt_back.png",
+      "bounds": {
+        "x": 390,
+        "y": 645,
+        "w": 372,
+        "h": 724
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "arm_L",
+      "name": "Left Arm & Cup",
+      "nameZh": "左臂与奶茶杯",
+      "group": "body",
+      "zIndex": 3,
+      "pivot": [
+        656,
+        455
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/qingluan/parts/arm_L.png",
+      "bounds": {
+        "x": 633,
+        "y": 301,
+        "w": 279,
+        "h": 393
+      },
+      "visible": false,
+      "opacity": 1
+    },
+    {
+      "id": "arm_L_idle",
+      "name": "Left Arm (Idle)",
+      "nameZh": "左臂（自然垂臂）",
+      "group": "body",
+      "zIndex": 4,
+      "pivot": [
+        656,
+        455
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/qingluan/parts/arm_L_idle.png",
+      "bounds": {
+        "x": 632,
+        "y": 407,
+        "w": 213,
+        "h": 456
+      },
+      "visible": false,
+      "opacity": 1
+    },
+    {
+      "id": "arm_L_fan",
+      "name": "Left Arm & Peacock Fan",
+      "nameZh": "左臂（执孔雀羽扇）",
+      "group": "body",
+      "zIndex": 5,
+      "pivot": [
+        656,
+        455
+      ],
+      "meshCols": 12,
+      "meshRows": 14,
+      "src": "./characters/qingluan/parts/arm_L_fan.png",
+      "bounds": {
+        "x": 624,
+        "y": 241,
+        "w": 263,
+        "h": 452
+      },
+      "visible": false,
+      "opacity": 1
+    },
+    {
+      "id": "arm_L_divine",
+      "name": "Left Arm & Divination Slip",
+      "nameZh": "左臂（指尖捏卦签）",
+      "group": "body",
+      "zIndex": 6,
+      "pivot": [
+        656,
+        455
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/qingluan/parts/arm_L_divine.png",
+      "bounds": {
+        "x": 635,
+        "y": 279,
+        "w": 225,
+        "h": 415
+      },
+      "visible": false,
+      "opacity": 1
+    },
+    {
+      "id": "arm_L_peace",
+      "name": "Left Arm (Peace Sign)",
+      "nameZh": "左臂（俏皮比耶）",
+      "group": "body",
+      "zIndex": 7,
+      "pivot": [
+        656,
+        455
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/qingluan/parts/arm_L_peace.png",
+      "bounds": {
+        "x": 631,
+        "y": 335,
+        "w": 216,
+        "h": 354
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "body_inner",
+      "name": "Body Inner",
+      "nameZh": "身体与上衣",
+      "group": "body",
+      "zIndex": 8,
+      "pivot": [
+        577,
+        645
+      ],
+      "meshCols": 16,
+      "meshRows": 36,
+      "src": "./characters/qingluan/parts/body_inner.png",
+      "bounds": {
+        "x": 458,
+        "y": 350,
+        "w": 286,
+        "h": 1143
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "neck_shadow",
+      "name": "Neck Shadow",
+      "nameZh": "颈部阴影",
+      "group": "body",
+      "zIndex": 9,
+      "pivot": [
+        577,
+        412
+      ],
+      "meshCols": 6,
+      "meshRows": 4,
+      "src": "./characters/qingluan/parts/neck_shadow.png",
+      "bounds": {
+        "x": 549,
+        "y": 376,
+        "w": 57,
+        "h": 45
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "body_inner"
+    },
+    {
+      "id": "skirt_pleated",
+      "name": "Slit Skirt",
+      "nameZh": "高开叉长裙",
+      "group": "body",
+      "zIndex": 10,
+      "pivot": [
+        577,
+        645
+      ],
+      "meshCols": 16,
+      "meshRows": 14,
+      "src": "./characters/qingluan/parts/skirt_pleated.png",
+      "bounds": {
+        "x": 382,
+        "y": 612,
+        "w": 387,
+        "h": 802
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "arms_skirt_curtsy",
+      "name": "Arms & Lifted Skirt (Curtsy)",
+      "nameZh": "双臂与轻提裙摆",
+      "group": "body",
+      "zIndex": 11,
+      "pivot": [
+        577,
+        645
+      ],
+      "meshCols": 16,
+      "meshRows": 18,
+      "src": "./characters/qingluan/parts/arms_skirt_curtsy.png",
+      "bounds": {
+        "x": 193,
+        "y": 471,
+        "w": 764,
+        "h": 857
+      },
+      "visible": false,
+      "opacity": 1
+    },
+    {
+      "id": "arm_R",
+      "name": "Right Arm",
+      "nameZh": "右臂",
+      "group": "body",
+      "zIndex": 12,
+      "pivot": [
+        484,
+        455
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/qingluan/parts/arm_R.png",
+      "bounds": {
+        "x": 354,
+        "y": 452,
+        "w": 186,
+        "h": 274
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "arm_R_idle",
+      "name": "Right Arm (Idle)",
+      "nameZh": "右臂（自然垂臂）",
+      "group": "body",
+      "zIndex": 13,
+      "pivot": [
+        484,
+        455
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/qingluan/parts/arm_R_idle.png",
+      "bounds": {
+        "x": 307,
+        "y": 453,
+        "w": 200,
+        "h": 410
+      },
+      "visible": false,
+      "opacity": 1
+    },
+    {
+      "id": "arm_R_fan",
+      "name": "Right Arm (Fan Pose)",
+      "nameZh": "右臂（羽扇流苏镯）",
+      "group": "body",
+      "zIndex": 14,
+      "pivot": [
+        484,
+        455
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/qingluan/parts/arm_R_fan.png",
+      "bounds": {
+        "x": 354,
+        "y": 452,
+        "w": 186,
+        "h": 281
+      },
+      "visible": false,
+      "opacity": 1
+    },
+    {
+      "id": "arms_doll_sparkle",
+      "name": "Arms & Sparkle Doll",
+      "nameZh": "双臂捧Q版花火玩偶",
+      "group": "body",
+      "zIndex": 15,
+      "pivot": [
+        577,
+        645
+      ],
+      "meshCols": 14,
+      "meshRows": 14,
+      "src": "./characters/qingluan/parts/arms_doll_sparkle.png",
+      "bounds": {
+        "x": 403,
+        "y": 374,
+        "w": 383,
+        "h": 374
+      },
+      "visible": false,
+      "opacity": 1
+    },
+    {
+      "id": "arms_pose_chin",
+      "name": "Arms (Chin Rest)",
+      "nameZh": "双臂（单手托腮）",
+      "group": "body",
+      "zIndex": 16,
+      "pivot": [
+        577,
+        645
+      ],
+      "meshCols": 14,
+      "meshRows": 14,
+      "src": "./characters/qingluan/parts/arms_pose_chin.png",
+      "bounds": {
+        "x": 364,
+        "y": 313,
+        "w": 398,
+        "h": 409
+      },
+      "visible": false,
+      "opacity": 1
+    },
+    {
+      "id": "ear_R",
+      "name": "Right Ear",
+      "nameZh": "右耳",
+      "group": "head",
+      "zIndex": 17,
+      "pivot": [
+        525,
+        342
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/qingluan/parts/ear_R.png",
+      "bounds": {
+        "x": 513,
+        "y": 320,
+        "w": 42,
+        "h": 43
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "ear_L",
+      "name": "Left Ear",
+      "nameZh": "左耳",
+      "group": "head",
+      "zIndex": 18,
+      "pivot": [
+        626,
+        342
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/qingluan/parts/ear_L.png",
+      "bounds": {
+        "x": 599,
+        "y": 321,
+        "w": 42,
+        "h": 42
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "earring_R",
+      "name": "Right Earring",
+      "nameZh": "右苗银耳饰",
+      "group": "accessory",
+      "zIndex": 19,
+      "pivot": [
+        528.5,
+        355
+      ],
+      "meshCols": 4,
+      "meshRows": 6,
+      "src": "./characters/qingluan/parts/earring_R.png",
+      "bounds": {
+        "x": 510,
+        "y": 351,
+        "w": 38,
+        "h": 67
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "earring_L",
+      "name": "Left Earring",
+      "nameZh": "左苗银耳饰",
+      "group": "accessory",
+      "zIndex": 20,
+      "pivot": [
+        620.5,
+        358
+      ],
+      "meshCols": 4,
+      "meshRows": 6,
+      "src": "./characters/qingluan/parts/earring_L.png",
+      "bounds": {
+        "x": 602,
+        "y": 354,
+        "w": 38,
+        "h": 59
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "face_base",
+      "name": "Face Base",
+      "nameZh": "脸底",
+      "group": "head",
+      "zIndex": 21,
+      "pivot": [
+        577,
+        392
+      ],
+      "meshCols": 14,
+      "meshRows": 14,
+      "src": "./characters/qingluan/parts/face_base.png",
+      "bounds": {
+        "x": 517,
+        "y": 230,
+        "w": 121,
+        "h": 166
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "nose",
+      "name": "Nose",
+      "nameZh": "鼻子",
+      "group": "face",
+      "zIndex": 22,
+      "pivot": [
+        577,
+        352
+      ],
+      "meshCols": 2,
+      "meshRows": 2,
+      "src": "./characters/qingluan/parts/nose.png",
+      "bounds": {
+        "x": 575,
+        "y": 343,
+        "w": 10,
+        "h": 16
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_sclera",
+      "name": "Right Sclera",
+      "nameZh": "右眼白",
+      "group": "face",
+      "zIndex": 23,
+      "pivot": [
+        549.04,
+        329.42
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/qingluan/parts/eye_R_sclera.png",
+      "bounds": {
+        "x": 535,
+        "y": 323,
+        "w": 29,
+        "h": 14
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_iris",
+      "name": "Right Iris",
+      "nameZh": "右虹膜",
+      "group": "face",
+      "zIndex": 24,
+      "pivot": [
+        549.04,
+        329.42
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/qingluan/parts/eye_R_iris.png",
+      "bounds": {
+        "x": 538,
+        "y": 321,
+        "w": 22,
+        "h": 17
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_R_highlight_sub",
+      "name": "Right Sub Highlight",
+      "nameZh": "右眼次高光",
+      "group": "face",
+      "zIndex": 25,
+      "pivot": [
+        549.04,
+        329.42
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/qingluan/parts/eye_R_highlight_sub.png",
+      "bounds": {
+        "x": 538,
+        "y": 328,
+        "w": 22,
+        "h": 9
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_R_highlight_main",
+      "name": "Right Main Highlight",
+      "nameZh": "右眼主高光",
+      "group": "face",
+      "zIndex": 26,
+      "pivot": [
+        549.04,
+        329.42
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/qingluan/parts/eye_R_highlight_main.png",
+      "bounds": {
+        "x": 538,
+        "y": 325,
+        "w": 14,
+        "h": 8
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_R_starry",
+      "name": "Right Starry Eye",
+      "nameZh": "右星星眼",
+      "group": "face",
+      "zIndex": 27,
+      "pivot": [
+        549.04,
+        329.42
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/qingluan/parts/eye_R_starry.png",
+      "bounds": {
+        "x": 543,
+        "y": 324,
+        "w": 12,
+        "h": 11
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_R_lashes_lower",
+      "name": "Right Lower Lashes",
+      "nameZh": "右下睫毛",
+      "group": "face",
+      "zIndex": 28,
+      "pivot": [
+        549.04,
+        329.42
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/qingluan/parts/eye_R_lashes_lower.png",
+      "bounds": {
+        "x": 536,
+        "y": 330,
+        "w": 23,
+        "h": 9
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_lashes_upper",
+      "name": "Right Upper Lashes",
+      "nameZh": "右上睫毛",
+      "group": "face",
+      "zIndex": 29,
+      "pivot": [
+        549.04,
+        329.42
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/qingluan/parts/eye_R_lashes_upper.png",
+      "bounds": {
+        "x": 532,
+        "y": 316,
+        "w": 33,
+        "h": 17
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_crease",
+      "name": "Right Eyelid Crease",
+      "nameZh": "右双眼皮",
+      "group": "face",
+      "zIndex": 30,
+      "pivot": [
+        549.04,
+        329.42
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/qingluan/parts/eye_R_crease.png",
+      "bounds": {
+        "x": 537,
+        "y": 316,
+        "w": 24,
+        "h": 9
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_closed",
+      "name": "Right Closed Eye",
+      "nameZh": "右闭眼",
+      "group": "face",
+      "zIndex": 31,
+      "pivot": [
+        549.04,
+        329.42
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/qingluan/parts/eye_R_closed.png",
+      "bounds": {
+        "x": 535,
+        "y": 325,
+        "w": 28,
+        "h": 8
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_sclera",
+      "name": "Left Sclera",
+      "nameZh": "左眼白",
+      "group": "face",
+      "zIndex": 32,
+      "pivot": [
+        605.37,
+        331.4
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/qingluan/parts/eye_L_sclera.png",
+      "bounds": {
+        "x": 592,
+        "y": 326,
+        "w": 27,
+        "h": 12
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_iris",
+      "name": "Left Iris",
+      "nameZh": "左虹膜",
+      "group": "face",
+      "zIndex": 33,
+      "pivot": [
+        605.37,
+        331.4
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/qingluan/parts/eye_L_iris.png",
+      "bounds": {
+        "x": 595,
+        "y": 324,
+        "w": 21,
+        "h": 15
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_L_highlight_sub",
+      "name": "Left Sub Highlight",
+      "nameZh": "左眼次高光",
+      "group": "face",
+      "zIndex": 34,
+      "pivot": [
+        605.37,
+        331.4
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/qingluan/parts/eye_L_highlight_sub.png",
+      "bounds": {
+        "x": 598,
+        "y": 330,
+        "w": 18,
+        "h": 8
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_L_highlight_main",
+      "name": "Left Main Highlight",
+      "nameZh": "左眼主高光",
+      "group": "face",
+      "zIndex": 35,
+      "pivot": [
+        605.37,
+        331.4
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/qingluan/parts/eye_L_highlight_main.png",
+      "bounds": {
+        "x": 601,
+        "y": 327,
+        "w": 15,
+        "h": 8
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_L_starry",
+      "name": "Left Starry Eye",
+      "nameZh": "左星星眼",
+      "group": "face",
+      "zIndex": 36,
+      "pivot": [
+        605.37,
+        331.4
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/qingluan/parts/eye_L_starry.png",
+      "bounds": {
+        "x": 600,
+        "y": 326,
+        "w": 10,
+        "h": 11
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_L_lashes_lower",
+      "name": "Left Lower Lashes",
+      "nameZh": "左下睫毛",
+      "group": "face",
+      "zIndex": 37,
+      "pivot": [
+        605.37,
+        331.4
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/qingluan/parts/eye_L_lashes_lower.png",
+      "bounds": {
+        "x": 596,
+        "y": 331,
+        "w": 23,
+        "h": 10
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_lashes_upper",
+      "name": "Left Upper Lashes",
+      "nameZh": "左上睫毛",
+      "group": "face",
+      "zIndex": 38,
+      "pivot": [
+        605.37,
+        331.4
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/qingluan/parts/eye_L_lashes_upper.png",
+      "bounds": {
+        "x": 590,
+        "y": 317,
+        "w": 31,
+        "h": 18
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_crease",
+      "name": "Left Eyelid Crease",
+      "nameZh": "左双眼皮",
+      "group": "face",
+      "zIndex": 39,
+      "pivot": [
+        605.37,
+        331.4
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/qingluan/parts/eye_L_crease.png",
+      "bounds": {
+        "x": 594,
+        "y": 318,
+        "w": 23,
+        "h": 8
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_closed",
+      "name": "Left Closed Eye",
+      "nameZh": "左闭眼",
+      "group": "face",
+      "zIndex": 40,
+      "pivot": [
+        605.37,
+        331.4
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/qingluan/parts/eye_L_closed.png",
+      "bounds": {
+        "x": 592,
+        "y": 327,
+        "w": 27,
+        "h": 8
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_cavity",
+      "name": "Mouth Cavity",
+      "nameZh": "口腔内壁",
+      "group": "face",
+      "zIndex": 41,
+      "pivot": [
+        577,
+        368.5
+      ],
+      "meshCols": 8,
+      "meshRows": 6,
+      "src": "./characters/qingluan/parts/mouth_cavity.png",
+      "bounds": {
+        "x": 564,
+        "y": 361,
+        "w": 26,
+        "h": 18
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_tongue",
+      "name": "Mouth Tongue",
+      "nameZh": "舌头",
+      "group": "face",
+      "zIndex": 42,
+      "pivot": [
+        577,
+        368.5
+      ],
+      "meshCols": 6,
+      "meshRows": 4,
+      "src": "./characters/qingluan/parts/mouth_tongue.png",
+      "bounds": {
+        "x": 566,
+        "y": 367,
+        "w": 22,
+        "h": 15
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "mouth_cavity"
+    },
+    {
+      "id": "mouth_teeth",
+      "name": "Mouth Teeth",
+      "nameZh": "牙齿",
+      "group": "face",
+      "zIndex": 43,
+      "pivot": [
+        577,
+        368.5
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/qingluan/parts/mouth_teeth.png",
+      "bounds": {
+        "x": 566,
+        "y": 361,
+        "w": 23,
+        "h": 9
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "mouth_cavity"
+    },
+    {
+      "id": "mouth_lip_open",
+      "name": "Open Lips",
+      "nameZh": "张嘴唇线",
+      "group": "face",
+      "zIndex": 44,
+      "pivot": [
+        577,
+        368.5
+      ],
+      "meshCols": 8,
+      "meshRows": 6,
+      "src": "./characters/qingluan/parts/mouth_lip_open.png",
+      "bounds": {
+        "x": 564,
+        "y": 361,
+        "w": 26,
+        "h": 18
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_pout",
+      "name": "Pout Mouth",
+      "nameZh": "嘟嘴口型",
+      "group": "face",
+      "zIndex": 45,
+      "pivot": [
+        577,
+        368.5
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/qingluan/parts/mouth_pout.png",
+      "bounds": {
+        "x": 570,
+        "y": 362,
+        "w": 14,
+        "h": 14
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_closed",
+      "name": "Closed Mouth",
+      "nameZh": "闭嘴微笑",
+      "group": "face",
+      "zIndex": 46,
+      "pivot": [
+        577,
+        368.5
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/qingluan/parts/mouth_closed.png",
+      "bounds": {
+        "x": 564,
+        "y": 365,
+        "w": 27,
+        "h": 8
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "brow_R",
+      "name": "Right Brow",
+      "nameZh": "右眉",
+      "group": "face",
+      "zIndex": 47,
+      "pivot": [
+        547,
+        307.5
+      ],
+      "meshCols": 8,
+      "meshRows": 2,
+      "src": "./characters/qingluan/parts/brow_R.png",
+      "bounds": {
+        "x": 526,
+        "y": 303,
+        "w": 43,
+        "h": 11
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "brow_L",
+      "name": "Left Brow",
+      "nameZh": "左眉",
+      "group": "face",
+      "zIndex": 48,
+      "pivot": [
+        609.5,
+        308
+      ],
+      "meshCols": 8,
+      "meshRows": 2,
+      "src": "./characters/qingluan/parts/brow_L.png",
+      "bounds": {
+        "x": 590,
+        "y": 304,
+        "w": 39,
+        "h": 9
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_side_R",
+      "name": "Right Side Hair",
+      "nameZh": "右鬓角侧发",
+      "group": "hair",
+      "zIndex": 49,
+      "pivot": [
+        520,
+        275
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/qingluan/parts/hair_side_R.png",
+      "bounds": {
+        "x": 472,
+        "y": 246,
+        "w": 89,
+        "h": 145
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_side_L",
+      "name": "Left Side Hair",
+      "nameZh": "左鬓角侧发",
+      "group": "hair",
+      "zIndex": 50,
+      "pivot": [
+        632,
+        275
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/qingluan/parts/hair_side_L.png",
+      "bounds": {
+        "x": 604,
+        "y": 243,
+        "w": 85,
+        "h": 191
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_bangs",
+      "name": "Front Bangs",
+      "nameZh": "前刘海",
+      "group": "hair",
+      "zIndex": 51,
+      "pivot": [
+        577,
+        235
+      ],
+      "meshCols": 14,
+      "meshRows": 12,
+      "src": "./characters/qingluan/parts/hair_bangs.png",
+      "bounds": {
+        "x": 472,
+        "y": 206,
+        "w": 217,
+        "h": 193
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "ahoge",
+      "name": "Ahoge Crest",
+      "nameZh": "羽饰呆毛",
+      "group": "hair",
+      "zIndex": 52,
+      "pivot": [
+        512,
+        290
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/qingluan/parts/ahoge.png",
+      "bounds": {
+        "x": 489,
+        "y": 168,
+        "w": 65,
+        "h": 154
+      },
+      "visible": true,
+      "opacity": 1
+    }
+  ]
+}
